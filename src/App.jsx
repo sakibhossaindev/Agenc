@@ -1,8 +1,18 @@
 import React from 'react'
+import Container from './components/Container'
+import Flex from './components/Flex'
+import Buttom from './components/Buttom'
 
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+      <Container>
+        
+      <Buttom/>
+      
+      </Container>
+
+    </div>
   )
 }
 
