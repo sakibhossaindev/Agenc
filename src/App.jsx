@@ -1,20 +1,14 @@
+import  Container  from './components/Container'
 import React from 'react'
-import Container from './components/Container'
-import Flex from './components/Flex'
-import Buttom from './components/Buttom'
 import Image from './components/Image'
+import bennar from './assets/hero.png'
+
 
 const App = () => {
   return (
-    <div>
-      <Container>
-        
-      <Image src=""/>
-      
-      
-      </Container>
-
-    </div>
+    <Container>
+      <Image src={"bennar"} />
+    </Container>
   )
 }
 

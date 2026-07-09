@@ -1,8 +1,8 @@
 import React from 'react'
 
-const Image = (src,alt,className ) => {
+const Image = (className,src,alt ) => {
   return (
-    
+   
     <img className={className} src={src} alt={alt} />
   )
 }
